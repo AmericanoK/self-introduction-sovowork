@@ -7,7 +7,8 @@ import './index.css'
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    {/* 增加 basename="/self-introduction" 和部署路径匹配 */}
+    <BrowserRouter basename="/self-introduction">
       <ThemeProvider>
         <App />
       </ThemeProvider>
